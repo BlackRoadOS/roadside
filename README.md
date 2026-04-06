@@ -1,46 +1,43 @@
-# RoadSide
+# roadside — BlackRoad OS
 
-*Pull over. We'll take it from here.*
+**Live:** [roadside.blackroad.io](https://roadside.blackroad.io)
+**Part of:** [BlackRoad OS](https://os.blackroad.io) — browser-based desktop with 27 AI agents
 
-Your personal onboarding agent that sets up your entire BlackRoad in minutes through simple conversation.
+## Try It
 
-## The Ride
+Open [os.blackroad.io](https://os.blackroad.io) in any browser. No signup required. Click roadside in the dock.
 
-Pull over at RoadSide. First time on the road? RoadSide hops in, asks where you're headed, collects what you need, and preps the car. You just answer a few questions. It handles the rest.
+Or visit [roadside.blackroad.io](https://roadside.blackroad.io) directly.
 
 ## What It Does
 
-Conversational setup wizard that walks new users through account creation, AI imports, CarKeys vault setup, RoadTrip passenger selection, and preference configuration — all through natural language chat.
+roadside is one of 17 products in BlackRoad OS, a browser-based operating system running on 5 Raspberry Pi 5 computers with Hailo-8 AI accelerators.
 
-## Integrations
+- **    2464 lines** of working code
+- Workers AI powered (Llama 3.1/3.2)
+- D1 database (SQLite at edge)
+- Part of the 27-agent ecosystem
+- No ads. No tracking. No algorithm.
 
-| Service | Role |
-|---------|------|
-| **Clerk** | Account creation and authentication flow |
-| **Cloudflare Workers** | Onboarding logic at the edge |
-| **Cloudflare D1** | Onboarding progress and user preferences |
-| **Ollama / Workers AI** | Powers the conversational agent |
-| **CarKeys** | Auto-generates first credential vault |
-| **RoadTrip** | Sets up initial agent convoy |
-| **CarPool** | Handles external AI imports during setup |
+## Stack
 
-## Features
+- Runtime: Cloudflare Workers
+- Database: Cloudflare D1
+- AI: Workers AI
+- Auth: CarKeys (JWT + D1 sessions)
 
-- Conversational wizard — asks simple questions, handles the rest
-- Auto-creates CarKeys vault and first API keys
-- Imports existing AI data (ChatGPT, Claude, Google Docs) via CarPool
-- Configures RoadTrip with recommended agents
-- Progress dashboard showing setup completion
-- "Reset and try again" with zero data loss
+## BlackRoad OS
 
-## Status
+17 products. 27 AI agents. 4 workspaces. Voice commands. Mesh compute. $200 of hardware.
 
-**PLANNED**
+- **OS:** [os.blackroad.io](https://os.blackroad.io)
+- **Social:** [backroad.blackroad.io](https://backroad.blackroad.io)
+- **Agents:** [roadtrip.blackroad.io](https://roadtrip.blackroad.io)
+- **Tutor:** [roadie.blackroad.io](https://roadie.blackroad.io)
+- **Search:** [roadview.blackroad.io](https://roadview.blackroad.io)
+- **Code:** [roadcode.blackroad.io](https://roadcode.blackroad.io)
+- **GitHub:** [github.com/BlackRoadOS](https://github.com/BlackRoadOS)
 
-## How It Powers The BlackRoad
+## License
 
-RoadSide is the friendly voice that gets you rolling before you even realize you're on the road.
-
----
-
-Part of [BlackRoad OS](https://blackroad.io) — Remember the Road. Pave Tomorrow.
+PROPRIETARY. Copyright 2025-2026 BlackRoad OS, Inc. All rights reserved.
