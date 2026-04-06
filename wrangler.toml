@@ -1,0 +1,11 @@
+name = "roadside-blackroad"
+main = "src/worker.js"
+compatibility_date = "2026-03-31"
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "roadside"
+database_id = "ddf034a8-e90e-45a8-b27a-d9b1489a2b66"
